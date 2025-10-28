@@ -1,0 +1,462 @@
+/* =========================================
+   ADDITIONAL STYLES FOR SETTINGS & ABOUT
+   ========================================= */
+
+/* About Card */
+.about-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+}
+
+.about-card h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.about-card p {
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.about-desc {
+    line-height: 1.6;
+    margin-top: 15px;
+    margin-bottom: 20px !important;
+}
+
+.about-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.about-link {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 12px 20px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.about-link:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Modal Styles Enhancement */
+.btn-danger {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #c0392b;
+    box-shadow: 0 5px 15px rgba(231, 76, 60, 0.3);
+}
+
+.btn-secondary {
+    background-color: #95a5a6;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #7f8c8d;
+}
+
+.modal-body ul {
+    text-align: left;
+    color: var(--text-dark);
+}
+
+.modal-body ul li {
+    margin-bottom: 8px;
+}
+
+/* Form Input */
+.form-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid var(--grey-border);
+    border-radius: 8px;
+    font-family: var(--font-main);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--dark-green);
+    box-shadow: 0 0 0 3px rgba(10, 77, 47, 0.1);
+}
+
+/* Toast Animation */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -20px);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+.toast {
+    animation: slideDown 0.4s ease;
+}
+
+/* Input Group Label */
+.input-group label {
+    display: block;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+/* Enhanced Card Hover Effects */
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(10, 77, 47, 0.1), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 15px;
+}
+
+.stat-card:hover::before {
+    opacity: 1;
+}
+
+/* Pulse Animation for Streak */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.stat-card:nth-child(4):hover .stat-icon {
+    animation: pulse 1s ease infinite;
+}
+
+/* =========================================
+   ENHANCED QUIZ SYSTEM STYLES
+   ========================================= */
+
+/* Quiz Timer */
+.quiz-timer {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: linear-gradient(135deg, #ff6b6b, #ee5a6f);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+    z-index: 100;
+    animation: fadeInScale 0.4s ease;
+}
+
+.quiz-timer.warning {
+    animation: pulse 0.5s ease infinite;
+    background: linear-gradient(135deg, #f39c12, #e67e22);
+}
+
+/* Quiz Score Display */
+.quiz-score {
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+}
+
+.quiz-score h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.quiz-score .score-value {
+    font-size: 4rem;
+    font-weight: 900;
+    margin: 20px 0;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.quiz-score .score-message {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+/* Stars Rating */
+.stars-rating {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    font-size: 2.5rem;
+    margin: 20px 0;
+}
+
+.star {
+    color: #ffd700;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+    animation: starPop 0.5s ease backwards;
+}
+
+.star:nth-child(1) { animation-delay: 0.1s; }
+.star:nth-child(2) { animation-delay: 0.2s; }
+.star:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes starPop {
+    0% {
+        transform: scale(0) rotate(-180deg);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1) rotate(0deg);
+        opacity: 1;
+    }
+}
+
+/* Quiz Results Actions */
+.quiz-results-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.quiz-results-actions .btn {
+    width: 100%;
+}
+
+/* =========================================
+   CONFETTI ANIMATION
+   ========================================= */
+
+.confetti {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    background-color: #f0f;
+    top: -10px;
+    z-index: 9999;
+    animation: confetti-fall 3s linear forwards;
+}
+
+@keyframes confetti-fall {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* =========================================
+   LOADING STATES
+   ========================================= */
+
+.skeleton {
+    background: linear-gradient(
+        90deg,
+        #f0f0f0 25%,
+        #e0e0e0 50%,
+        #f0f0f0 75%
+    );
+    background-size: 200% 100%;
+    animation: skeleton-loading 1.5s infinite;
+    border-radius: 8px;
+}
+
+@keyframes skeleton-loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+.skeleton-text {
+    height: 16px;
+    margin-bottom: 10px;
+}
+
+.skeleton-card {
+    height: 100px;
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   EMPTY STATES
+   ========================================= */
+
+.empty-state {
+    text-align: center;
+    padding: 50px 20px;
+    color: var(--text-grey);
+}
+
+.empty-state-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    opacity: 0.5;
+}
+
+.empty-state h3 {
+    font-size: 1.3rem;
+    color: var(--text-dark);
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   BADGE SYSTEM
+   ========================================= */
+
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.badge-new {
+    background-color: #3498db;
+    color: white;
+}
+
+.badge-completed {
+    background-color: #27ae60;
+    color: white;
+}
+
+.badge-locked {
+    background-color: #95a5a6;
+    color: white;
+}
+
+.badge-premium {
+    background: linear-gradient(135deg, #ffd700, #ffed4e);
+    color: #333;
+}
+
+/* =========================================
+   RESPONSIVE ENHANCEMENTS
+   ========================================= */
+
+@media (max-width: 380px) {
+    .about-card {
+        padding: 20px;
+    }
+    
+    .about-card h3 {
+        font-size: 1.5rem;
+    }
+    
+    .quiz-timer {
+        top: 10px;
+        right: 10px;
+        padding: 8px 15px;
+        font-size: 1rem;
+    }
+    
+    .quiz-score .score-value {
+        font-size: 3rem;
+    }
+}
+
+@media (min-width: 768px) {
+    .about-links {
+        flex-direction: row;
+        justify-content: center;
+    }
+    
+    .quiz-results-actions {
+        flex-direction: row;
+    }
+}
+
+/* =========================================
+   DARK MODE ADDITIONAL STYLES
+   ========================================= */
+
+body.dark-mode .about-card {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+}
+
+body.dark-mode .form-input {
+    background-color: #0f3460;
+    border-color: #2d3436;
+    color: #eee;
+}
+
+body.dark-mode .modal-content {
+    background-color: #16213e;
+    color: #eee;
+}
+
+body.dark-mode .modal-body ul {
+    color: #bbb;
+}
+
+body.dark-mode .skeleton {
+    background: linear-gradient(
+        90deg,
+        #2d3436 25%,
+        #34495e 50%,
+        #2d3436 75%
+    );
+}
+
+/* =========================================
+   PRINT STYLES
+   ========================================= */
+
+@media print {
+    .app-bottom-nav,
+    .app-nav,
+    .sidebar-menu,
+    .sidebar-overlay,
+    .menu-toggle,
+    .fab,
+    .toast {
+        display: none !important;
+    }
+    
+    .app-content-white {
+        margin: 0;
+        box-shadow: none;
+    }
+}
+    
